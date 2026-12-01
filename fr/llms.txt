@@ -224,7 +224,7 @@ R : Comparez l’offre réelle après impôts, assurances, trajets et coût de l
 ## Page Index (Auto-Generated Summary)
 
 - **Index Generated**: 2026-12-01
-- **Pages in this language**: 48765
+- **Pages in this language**: 48799
 - **Tax & Salary Calculators**: 460 pages
 - **Service Comparators**: 9 pages
 - **Tax & Pension**: 13 pages
@@ -234,5 +234,5 @@ R : Comparez l’offre réelle après impôts, assurances, trajets et coût de l
 - **Job Board**: 25529 pages
 - **Blog pages, hubs and archives**: 4452 pages
 - **Glossary**: 42 pages
-- **Other Pages**: 17896 pages
+- **Other Pages**: 17930 pages
 - **Full URL index**: [/llms-index.txt](https://frontaliereticino.ch/llms-index.txt)
