@@ -223,7 +223,7 @@ R : Comparez l’offre réelle après impôts, assurances, trajets et coût de l
 
 ## Page Index (Auto-Generated Summary)
 
-- **Index Generated**: 2026-12-02
+- **Index Generated**: 2026-12-03
 - **Pages in this language**: 48643
 - **Tax & Salary Calculators**: 460 pages
 - **Service Comparators**: 9 pages
